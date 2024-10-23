@@ -8,3 +8,5 @@
 docs/_redirects
 docs/specimen/
 docs/vocabulary/
+config.bat
+node_modules
